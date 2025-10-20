@@ -1,0 +1,75 @@
+/* Theme variables */
+:root {
+  --brand-primary: #0d6efd;
+  --brand-success: #198754;
+  --brand-warning: #f59f00;
+  --text-muted: #6c757d;
+  --card-radius: 14px;
+  --card-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  --card-shadow-hover: 0 10px 24px rgba(0,0,0,0.12);
+  --transition-fast: 180ms ease;
+}
+
+/* Typography */
+body, .btn, .form-control, .card, .nav-link, .navbar-brand { 
+  font-family: 'Inter', 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, sans-serif; 
+}
+
+/* Navbar glassmorphism */
+.navbar {
+  backdrop-filter: saturate(180%) blur(10px);
+  -webkit-backdrop-filter: saturate(180%) blur(10px);
+  background: rgba(33, 37, 41, 0.85) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+/* Cards */
+.card { 
+  border: 0; 
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+.card:hover { 
+  transform: translateY(-4px); 
+  box-shadow: var(--card-shadow-hover);
+}
+.card .card-header { 
+  border-top-left-radius: var(--card-radius);
+  border-top-right-radius: var(--card-radius);
+}
+
+/* Buttons */
+.btn { transition: transform var(--transition-fast), box-shadow var(--transition-fast); }
+.btn:hover { transform: translateY(-1px); box-shadow: 0 6px 14px rgba(13,110,253,0.18); }
+
+/* Hero section */
+.hero {
+  background: linear-gradient(135deg, rgba(13,110,253,0.10), rgba(25,135,84,0.08));
+  border-radius: 18px;
+  padding: 28px 24px;
+  margin-bottom: 28px;
+}
+.hero h1 { font-weight: 700; letter-spacing: 0.2px; }
+.hero p { color: var(--text-muted); margin: 0; }
+
+/* Chart bar container improvements */
+.chart-container .bg-primary { 
+  background: linear-gradient(180deg, #3d8bfd, var(--brand-primary));
+}
+
+/* List / table enhancements */
+table thead th { position: sticky; top: 0; background: #fff; z-index: 1; }
+.table-striped tbody tr:hover { background: rgba(13,110,253,0.06); }
+
+/* Count-up numbers */
+.stat-number { font-weight: 800; letter-spacing: 0.3px; }
+
+/* Subtle section spacing */
+.section-title { font-weight: 600; margin-bottom: 12px; }
+
+/* Links */
+a.text-decoration-none:hover { text-decoration: underline !important; }
+
+
+
